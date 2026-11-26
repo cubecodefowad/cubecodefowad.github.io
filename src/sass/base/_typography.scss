@@ -1,57 +1,97 @@
-@import url("https://fonts.googleapis.com/css?family=Montserrat:400,700");
-
-h1 {
-  font-weight: 700;
-  line-height: var(--lh-tight);
-  letter-spacing: var(--tracking-tight);
-}
-
-p,
-a {
-  font-family: "Montserrat", sans-serif;
-  font-size: var(--fs-body);
+h1,
+h2,
+h3 {
+  font-family: $font-display;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  font-optical-sizing: auto;
 }
 
 p {
-  line-height: var(--lh-body);
+  text-wrap: pretty;
 }
 
-a,
-a:link,
-a:hover,
-a:visited,
-a:active {
-  text-decoration: none;
+p,
+li,
+dd,
+figcaption {
+  font-size: var(--fs-base);
 }
 
-a:hover {
-  transition: all var(--dur-fast) ease-in-out;
+.section {
+  position: relative;
+  padding-block: var(--section-y);
 }
 
-.section-title {
-  margin: 0px;
-  margin-bottom: 4.5rem;
-  font-size: var(--fs-h2);
-  font-weight: 700;
-  line-height: var(--lh-tight);
-  letter-spacing: var(--tracking-tight);
-  text-transform: uppercase;
+.section--endorsement {
+  background-color: $accent;
+  color: $ink;
 
-  @include respond(phone) {
-    font-size: 2.8rem;
+  ::selection {
+    background-color: $ink;
+    color: $accent;
+  }
+
+  :focus-visible {
+    outline-color: $ink;
   }
 }
 
-.dark-blue-text {
-  color: $dark-blue-text !important;
+.section__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
 }
 
-.text-color-main {
-  @include supportColorForIE11();
+.section__title {
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  margin: 0;
+}
 
-  // The darker ramp stays legible at any size, so the gradient is kept on
-  // phones too instead of falling back to a flat grey.
+// Body copy at reading weight on the navy field.
+.about__text,
+.work__text,
+.role__text,
+.contact__text {
+  color: $paper-dim;
+}
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-bottom: 0.15rem;
+  color: $paper-dim;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  border-bottom: 1px solid rgba($accent, 0.32);
+  transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+
   &:hover {
-    transform: translateX(2px);
+    color: $accent;
+    border-color: $accent;
+
+    .icon {
+      transform: translate(2px, -2px);
+    }
+  }
+
+  @include focus-ring;
+}
+
+.section--endorsement .link-arrow {
+  color: $ink;
+  border-color: rgba($ink, 0.35);
+
+  &:hover {
+    color: $ink;
+    border-color: $ink;
   }
 }

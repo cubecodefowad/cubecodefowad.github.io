@@ -1,0 +1,71 @@
+// The only inverted surface on the page: one full-bleed black field that carries
+// the human proof, placed between the roles and the formal credentials.
+.section--endorsement {
+  padding-block: clamp(3.75rem, 6.5vw, 5.5rem);
+}
+
+.endorsement {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  gap: clamp(1.5rem, 3.5vw, 3.5rem);
+  // The label shares the quote's first-line baseline instead of its box top.
+  align-items: baseline;
+
+  &__title {
+    font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: $ink;
+  }
+
+  &__figure {
+    margin: 0;
+  }
+
+  // Every line starts on the same edge, including the one carrying the
+  // opening quotation mark.
+  &__quote {
+    margin: 0;
+    font-family: $font-display;
+    font-size: clamp(1.5rem, 2.9vw, 2.75rem);
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: -0.024em;
+    color: $ink;
+    max-width: 44ch;
+  }
+
+  // The rule runs the full measure of the quote above it, so the attribution
+  // and the quote share one left and right edge.
+  &__by {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin-top: clamp(2rem, 3.5vw, 2.75rem);
+    padding-top: 1.4rem;
+    border-top: 1px solid rgba($ink, 0.22);
+  }
+
+  &__name {
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  // Ink at 72% over white stays at 5.2:1.
+  &__role {
+    color: rgba($ink, 0.72);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+}
+
+@include respond(tab-port) {
+  .endorsement {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+
+    &__quote {
+      max-width: 34ch;
+    }
+  }
+}

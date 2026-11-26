@@ -1,0 +1,50 @@
+// A plate is any framed piece of evidence: a product screenshot or the portrait.
+// One border, no shadow, so depth never doubles up.
+.plate {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background-color: $ink-raised;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-plate);
+  transition: border-color var(--dur) var(--ease);
+
+  &:hover {
+    border-color: var(--line-strong);
+  }
+
+  @include focus-ring;
+}
+
+// <picture> is inline by default, so it has to carry the plate's full height.
+.plate picture,
+.portrait picture {
+  display: block;
+  height: 100%;
+}
+
+.plate__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transform: scale(1.001);
+  transition: transform 0.9s var(--ease), filter 0.9s var(--ease);
+}
+
+// The portrait is shown as photographed: no colour grade, no tint, no overlay.
+.portrait {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background-color: $ink-raised;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-plate);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 20%;
+  }
+}

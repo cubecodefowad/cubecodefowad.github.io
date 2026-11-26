@@ -1,16 +1,48 @@
-// The experience section reuses the project row layout from _projects.scss, so
-// it only owns its surface and the rhythm around it.
-#experience {
-  // Continues the white projects surface, so the two sections read as one
-  // continuous list of work.
-  background-color: $white-color;
-  color: $dark-blue-text;
-  // The projects wrapper already runs out 12rem above this section, so the
-  // heading needs no extra top padding. The certifications gradient that
-  // follows owns the space it needs, so the bottom padding stays small.
-  padding: 0 0 2rem;
+.roles {
+  display: flex;
+  flex-direction: column;
+}
 
-  @include respond(phone) {
-    padding: 4rem 0 2rem;
+.role {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr) minmax(0, 2fr);
+  gap: clamp(1rem, 3vw, 3rem);
+  align-items: start;
+  padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-top: 1px solid var(--line);
+
+  &:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+
+  &__org {
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    font-weight: 600;
+  }
+
+  &__title {
+    margin-top: 0.35rem;
+    color: $accent;
+    font-size: 0.9375rem;
+  }
+
+  &__text {
+    max-width: 50ch;
+  }
+
+  &__link {
+    justify-self: end;
+  }
+}
+
+@include respond(tab-port) {
+  .role {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+
+    &__link {
+      justify-self: start;
+      margin-top: 0.35rem;
+    }
   }
 }

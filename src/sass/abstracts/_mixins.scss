@@ -1,93 +1,48 @@
-// MEDIA QUERY MANAGER
-/*
-
-0 - 600px:          Phone
-600px - 900px       Table Portrait
-900px - 1200px      Table Landscape
-[1200px - 1800px]   Desktop Normal Styles
-1800px +            Big Desktop
-
-1em = 16px
-
-ORDER: Base + Typography > Generar Layout + Grid > Page Layout > Components
-
-*/
+// Breakpoints: 600 / 768 / 900 / 1200, named for the device class they serve.
 @mixin respond($breakpoint) {
-  // Phone-xs
-  @if $breakpoint == phone-xs {
-    @media (max-width: 20em) {
-      @content;
-    } //0 - 320px
-  }
-  // Phone
   @if $breakpoint == phone {
     @media (max-width: 37.5em) {
       @content;
-    } //0 - 600px
-  }
-  // Table small
-  @if $breakpoint == tab-port-sm {
+    }
+  } @else if $breakpoint == tab-port-sm {
     @media (max-width: 48em) {
       @content;
-    } //768px
-  }
-  // Table Portrait
-  @if $breakpoint == tab-port {
+    }
+  } @else if $breakpoint == tab-port {
     @media (max-width: 56.25em) {
       @content;
-    } //900px
-  }
-  // Table Landscape
-  @if $breakpoint == tab-land {
+    }
+  } @else if $breakpoint == tab-land {
     @media (max-width: 75em) {
       @content;
-    } //1200px
-  }
-  // Big Desktop
-  @if $breakpoint == big-desktop {
-    @media (min-width: 112.5em) {
-      @content;
-    } //1800px +
+    }
   }
 }
 
-// Border White Mixin
-@mixin section-borders {
-  border: 1.5rem solid #fff;
-  border-top: 0;
-  border-bottom: 0;
+@mixin shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
 }
 
-// Gradient-filled text. The end stop is deliberately darker than the brand
-// gradient because the light end only reaches ~2.4:1 on the light surface.
-@mixin supportColorForIE11 {
-  // Fall for text-gradient not supported in IE11
-  color: $primary-color;
-  -webkit-text-fill-color: $primary-color; // fallback
-  @supports (-webkit-background-clip: text) or (background-clip: text) {
-    background-image: linear-gradient(
-      135deg,
-      $dark-blue-text 0%,
-      $accent-text 100%
-    );
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-  }
-}
-
-// Consistent, clearly visible keyboard focus ring.
-@mixin focus-ring($colour: $dark-blue-text) {
+@mixin focus-ring($colour: $accent) {
   &:focus-visible {
-    outline: 0.3rem solid $colour;
-    outline-offset: 0.3rem;
+    outline: 2px solid $colour;
+    outline-offset: 3px;
+    border-radius: 2px;
   }
 }
 
-@mixin supportIE11 {
-  // Provide your basic styles to support IE11
-  @media screen and (-ms-high-contrast: active),
-    screen and (-ms-high-contrast: none) {
-    @content;
-  }
+// Text that is present for assistive tech but takes no visual space.
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

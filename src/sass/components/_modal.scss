@@ -1,80 +1,63 @@
-/* Resume-on-request dialog. <dialog> gives the focus trap, Esc handling and
-   the dimmed backdrop for free, so only the appearance is set here. */
+/* Resume-on-request dialog. <dialog> supplies the focus trap, Esc handling and
+   the dimmed backdrop, so only the appearance is set here. */
 .resume-modal {
-  width: min(46rem, calc(100vw - 3.2rem));
-  padding: 3.6rem 3.2rem 3.2rem;
-  border: 0;
-  border-radius: var(--radius-md);
-  background-color: $white-color;
-  color: $dark-blue-text;
-  text-align: center;
-  box-shadow: var(--shadow-lift);
-  animation: resume-modal-in var(--dur-med) var(--ease-smooth);
+  // The global margin reset removes the UA's dialog centring, so restore it.
+  margin: auto;
+  width: min(28rem, calc(100vw - 2.5rem));
+  padding: 2.25rem 2rem 1.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-panel);
+  background-color: $ink-raised;
+  color: $paper;
+  box-shadow: 0 1.5rem 3.75rem -1.5rem rgba(10, 10, 10, 0.22);
+  animation: resume-modal-in var(--dur) var(--ease);
 
   &::backdrop {
-    background-color: rgba($dark-blue-text, 0.55);
-    animation: resume-modal-backdrop var(--dur-fast) var(--ease-smooth);
+    background-color: rgba(10, 10, 10, 0.42);
   }
 
   &__title {
-    margin-bottom: 1.2rem;
-    font-size: var(--fs-h3);
-    font-weight: 700;
-    line-height: 1.3;
-    letter-spacing: var(--tracking-tight);
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
   }
 
-  // #5a5a61 holds 6.7:1 on the dialog surface.
   &__text {
-    margin-bottom: 2.8rem;
-    color: $primary-color;
+    margin-bottom: 1.75rem;
+    color: $paper-dim;
+    font-size: 1rem;
   }
 
   &__actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 1.6rem;
     align-items: center;
-    justify-content: center;
+    gap: 0.75rem;
   }
 
   &__close {
-    padding: 1.1rem 1.4rem;
-    font-family: inherit;
-    font-size: var(--fs-sm);
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: $primary-color;
+    padding: 0.75rem 0.75rem;
+    font-size: 0.9375rem;
+    color: $muted;
     background: none;
     border: 0;
     cursor: pointer;
-    transition: color var(--dur-fast) var(--ease-smooth);
+    transition: color var(--dur) var(--ease);
 
     &:hover {
-      color: $dark-blue-text;
+      color: $paper;
     }
 
-    @include focus-ring($primary-color);
+    @include focus-ring;
   }
 }
 
 @keyframes resume-modal-in {
   from {
     opacity: 0;
-    transform: translateY(1.2rem) scale(0.98);
+    transform: translateY(0.75rem);
   }
   to {
     opacity: 1;
     transform: none;
-  }
-}
-
-@keyframes resume-modal-backdrop {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
   }
 }

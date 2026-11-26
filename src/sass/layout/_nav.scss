@@ -1,0 +1,178 @@
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  background-color: $ink;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--dur) var(--ease);
+
+  &.is-stuck {
+    border-bottom-color: var(--line);
+  }
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  height: var(--header-h);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: $paper;
+  font-family: $font-display;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+
+  &__mark {
+    width: 0.5rem;
+    height: 0.5rem;
+    background-color: $accent;
+    transition: background-color var(--dur) var(--ease);
+  }
+
+  &:hover &__mark {
+    background-color: $accent-dim;
+  }
+
+  @include focus-ring;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.2vw, 2rem);
+
+  &__link {
+    padding-block: 0.3rem;
+    color: rgba($paper, 0.68);
+    font-size: 0.9375rem;
+    border-bottom: 1px solid transparent;
+    transition: color var(--dur) var(--ease),
+      border-color var(--dur) var(--ease);
+
+    &:hover,
+    &[aria-current="true"] {
+      color: $paper;
+      border-bottom-color: $accent;
+    }
+
+    @include focus-ring;
+  }
+
+  &__cta {
+    padding: 0.5rem 0.85rem;
+    color: $accent;
+    font-size: 0.9375rem;
+    border: 1px solid rgba($accent, 0.45);
+    border-radius: 0.5rem;
+    transition: background-color var(--dur) var(--ease),
+      color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+
+    &:hover {
+      background-color: $accent;
+      border-color: $accent;
+      color: $ink;
+    }
+
+    @include focus-ring;
+  }
+}
+
+// Mobile menu: native <details> so it works before the script loads.
+.mobile-nav {
+  display: none;
+  position: relative;
+
+  &__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    list-style: none;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    cursor: pointer;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    @include focus-ring;
+  }
+
+  &__bars {
+    display: grid;
+    gap: 5px;
+    width: 17px;
+
+    span {
+      display: block;
+      height: 1.5px;
+      background-color: $paper;
+      transition: transform var(--dur) var(--ease);
+    }
+  }
+
+  &__panel {
+    position: fixed;
+    top: var(--header-h);
+    right: 0;
+    left: 0;
+    display: grid;
+    padding: 0.35rem var(--gutter) 1.75rem;
+    background-color: $ink;
+    border-bottom: 1px solid var(--line);
+    animation: mobile-nav-in 0.28s var(--ease);
+
+    a {
+      padding: 0.9rem 0;
+      color: $paper;
+      font-size: 1.125rem;
+      border-bottom: 1px solid var(--line);
+
+      &:last-child {
+        color: $accent;
+        border-bottom: 0;
+      }
+
+      @include focus-ring;
+    }
+  }
+
+  &[open] &__bars span:first-child {
+    transform: translateY(3.25px) rotate(45deg);
+  }
+
+  &[open] &__bars span:last-child {
+    transform: translateY(-3.25px) rotate(-45deg);
+  }
+}
+
+@keyframes mobile-nav-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.4rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@include respond(tab-port-sm) {
+  .site-nav {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: block;
+  }
+}

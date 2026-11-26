@@ -1,43 +1,63 @@
-#contact {
-  background-image: linear-gradient(
-    135deg,
-    $primary-color 0%,
-    $band-end 100%
-  );
-  -webkit-clip-path: polygon(0 12vh, 100% 0, 100% 100%, 0 100%);
-  clip-path: polygon(0 12vh, 100% 0, 100% 100%, 0 100%);
-  padding: 15rem 0 10rem 0;
-  margin-top: -10rem;
-  margin-bottom: -1px;
-  color: $white-color;
+.section--contact {
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
 
-  @include respond(tab-land) {
-    padding: 10rem 0;
-    clip-path: none;
-    margin-top: 0;
-    -webkit-clip-path: none;
+.contact {
+  &__title {
+    max-width: 16ch;
+    margin-bottom: clamp(1rem, 2vw, 1.5rem);
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    font-weight: 600;
+    letter-spacing: -0.035em;
   }
 
-  .contact-wrapper {
-    margin-top: 3.2rem;
-    padding: 0 2rem;
-    backface-visibility: hidden;
+  &__text {
+    max-width: 50ch;
+    font-size: var(--fs-lede);
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+  }
 
-    &__text {
-      margin-bottom: 3.2rem;
-      line-height: 1.6;
-      max-width: 68rem;
-      margin-left: auto;
-      margin-right: auto;
+  &__email {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: clamp(2rem, 4vw, 2.75rem);
+    padding-bottom: 0.12em;
+    color: $accent;
+    font-family: $font-display;
+    font-size: clamp(1.75rem, 4.4vw, 3.25rem);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    border-bottom: 1px solid rgba($accent, 0.35);
+    transition: color var(--dur) var(--ease),
+      border-color var(--dur) var(--ease);
+
+    .icon {
+      width: 0.62em;
+      height: 0.62em;
     }
 
-    &__text,
-    a {
-      font-size: 2.4rem;
+    &:hover {
+      color: $paper-dim;
+      border-bottom-color: $paper-dim;
 
-      @include respond(phone) {
-        font-size: 2rem;
+      .icon {
+        transform: translate(0.12em, -0.12em);
       }
     }
+
+    @include focus-ring;
+  }
+
+  &__links {
+    margin-top: 2.25rem;
+  }
+}
+
+@include respond(phone) {
+  .contact__title {
+    max-width: 12ch;
   }
 }

@@ -1,614 +1,706 @@
 <!DOCTYPE html>
-<html lang="en" class="sr">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FFFFFF" />
 
-        <title>Muhammad Fowad | Aspiring AI Developer</title>
-    
-    <meta name="keywords" content="cubecodefowad, Muhammad Fowad, python, html, css, react, typescript" />
+    <title>Muhammad Fowad — AI &amp; Software Developer</title>
 
+    <meta
+      name="keywords"
+      content="cubecodefowad, Muhammad Fowad, python, html, css, react, typescript"
+    />
     <meta
       name="description"
       content="Muhammad Fowad - AI and software developer from Al Khobar, Saudi Arabia. I build web apps with Python, Flask, React and TypeScript, and founded the Build-a-thon online hackathon."
     />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Muhammad Fowad | Aspiring AI Developer" />
+    <meta property="og:title" content="Muhammad Fowad — AI &amp; Software Developer" />
     <meta
       property="og:description"
       content="AI and software developer building web apps with Python, Flask, React and TypeScript. Founder of Build-a-thon, an online hackathon with 245 participants."
     />
 
-        <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
     <!-- Declaring an empty icon stops the browser falling back to /favicon.ico
          (which this site does not have) and showing a default tab icon. -->
     <link
       rel="icon"
       href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=="
     />
+
+    <!-- Reveal states only apply once JS has confirmed it can undo them. -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
     <link rel="stylesheet" href="styles.scss" />
-    <script
-      defer
-      src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"
-    ></script>
-    <noscript>
-      <style>
-        /* Without JS the .sr rule would hide every .load-hidden section. */
-        .sr .load-hidden {
-          visibility: visible !important;
-          opacity: 1 !important;
-        }
-      </style>
-    </noscript>
   </head>
 
-
   <body>
-    <div id="top"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-
-    <section id="hero" class="jumbotron">
-      <div class="container">
-        <h1 class="hero-title load-hidden">
-          Hi, my name is <span class="text-color-main">Muhammad Fowad</span>
-          <br />
-          I'm an Aspiring AI & Software Developer.
-          <br />
-          I build things at the intersection of AI, software, and community.
-        </h1>
-        <p class="hero-cta load-hidden">
-          <a rel="noreferrer" class="cta-btn cta-btn--hero" href="#about"
-            >Know more</a
-          >
-        </p>
-      </div>
-    </section>
-    <!-- /END Hero Section -->
-
-    <!-- **** About Section **** -->
-    <section id="about">
-      <div class="container">
-        <h2 class="section-title load-hidden">About me</h2>
-        <div class="row about-wrapper">
-          <div class="col-md-6 col-sm-12">
-            <div class="about-wrapper__image load-hidden">
-              <img
-                class="img-fluid rounded shadow-lg"
-                src="assets/profile.png"
-                alt="Portrait of Muhammad Fowad"
-                width="300"
-                height="388"
-                decoding="async"
-              />
-            </div>
-          </div>
-          <div class="col-md-6 col-sm-12">
-            <div class="about-wrapper__info load-hidden">
-              <p class="about-wrapper__info-text">
-                I'm an aspiring AI Developer from Saudi Arabia, passionate
-                about AI, software development, and cybersecurity. I build web
-                applications, experiment with AI, and turn ideas into real
-                projects using Python, Flask, React, and TypeScript.</p>
-              <p class="about-wrapper__info-text">
-                Outside coding, I'm the founder of Build-a-thon, an online
-                hackathon with 245 participants and over $19,500 in prizes and
-                sponsorships. I'm also President of my school's Computer Science
-                Club, where I lead a community of 40 members. My goal is to study
-                AI and build technology that makes a difference.
-              </p>
-              <span class="d-flex mt-3">
-                <a
-                  class="cta-btn cta-btn--resume js-resume-trigger"
-                  href="mailto:hi@fowad.lol"
-                  aria-haspopup="dialog"
-                >
-                  Request Resume
-                </a>
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- /END About Section -->
-
-    <!-- **** Projects Section **** -->
-    <section id="projects">
-      <div class="container">
-        <div class="project-wrapper">
-          <h2 class="section-title dark-blue-text load-hidden">Projects</h2>
-
-          <!-- Notice: each .row is a project -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Mushafly — Quran Reader</h3>
-                <div>
-                  <p class="mb-4">
-                    Built a Quran reader for all 114 surahs and 6,236 verses, pairing Arabic text with English and Indonesian translations, an Arabic commentary, source-derived Tajweed highlighting, and verse-by-verse recitation. Bookmarks and reading position stay privately on the device, with no account required.
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://mushafly.com"
-                >
-                  See Live
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://mushafly.com"
-                  target="_blank"
-                  aria-label="Open the Mushafly live site"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      class="img-fluid"
-                      src="assets/mushafly.png"
-                      alt="Mushafly Quran reader home page with the surah directory"
-                      width="1886"
-                      height="861"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <!-- /END Project -->
-
-          <!-- Notice: each .row is a project -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Internet Archaeologist</h3>
-                <div>
-                  <p class="mb-4">Built an AI-powered web app that estimates the age of internet sites and ranks them based on their historical significance. Combined interactive visualizations with automated analysis to make exploring internet history more engaging.
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://Archaeologist.fowad.lol/"
-                >
-                  See Live
-                </a>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn text-color-main"
-                  href="https://github.com/cubecodefowad/internet-archaeologist"
-                >
-                  Source Code
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://Archaeologist.fowad.lol/"
-                  target="_blank"
-                  aria-label="Open the Internet Archaeologist live site"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      class="img-fluid"
-                      src="assets/archaeologist.png"
-                      alt="Internet Archaeologist project interface"
-                      width="1867"
-                      height="862"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <!-- /END Project -->
-
-          <!-- Notice: each .row is a project -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">MindMaze</h3>
-                <div>
-                  <p class="mb-4">
-Built a Flask-based riddle game where players solve brain-teasing questions to progress through levels. Combined Python and web development to create an interactive experience that makes learning and problem-solving fun.
-
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://mindmaze.fowad.lol"
-                >
-                  See Live
-                </a>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn text-color-main"
-                  href="https://github.com/cubecodefowad/MindMaze"
-                >
-                  Source Code
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://mindmaze.fowad.lol"
-                  target="_blank"
-                  aria-label="Open the MindMaze live site"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      class="img-fluid"
-                      src="assets/mindmaze.png"
-                      alt="MindMaze riddle game interface"
-                      width="1885"
-                      height="855"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <!-- /END Project -->
-        </div>
-      </div>
-    </section>
-    <!-- /END Projects Section -->
-
-    <!-- **** Experience Section **** -->
-    <section id="experience">
-      <div class="container">
-        <div class="project-wrapper">
-          <h2 class="section-title dark-blue-text load-hidden">Experience</h2>
-
-          <!-- Notice: each .row is a role -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Bramwell — Founder</h3>
-                <div>
-                  <p class="mb-4">
-                    Founded Bramwell, a digital services and automation studio
-                    that helps small businesses work smarter. Built the practice
-                    around AI receptionists, responsive websites, business
-                    automation workflows, and custom AI integrations — taking
-                    each engagement from discovery and design through build and
-                    ongoing improvement.
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://bramwell.top"
-                >
-                  See Live
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://bramwell.top"
-                  target="_blank"
-                  aria-label="Open the Bramwell live site"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      class="img-fluid"
-                      src="assets/bramwell.png"
-                      alt="Bramwell home page with its digital services and automation hero"
-                      width="1886"
-                      height="861"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <!-- /END Experience -->
-
-          <!-- Notice: each .row is a role -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Build-a-thon — Founder &amp; Organizer</h3>
-                <div>
-                  <p class="mb-4">
-                    Founded and organized an online hackathon for developers
-                    aged 13–22, bringing together 245 participants and securing
-                    $19,500+ in prizes and sponsorships. Led event planning,
-                    sponsor coordination, and community building.
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://www.buildathon.dev"
-                >
-                  See Live
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://www.buildathon.dev"
-                  target="_blank"
-                  aria-label="Open the Build-a-thon live site"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      class="img-fluid"
-                      src="assets/buildathon.png"
-                      alt="Build-a-thon hackathon landing page"
-                      width="1886"
-                      height="861"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <!-- /END Experience -->
-        </div>
-      </div>
-    </section>
-    <!-- /END Experience Section -->
-
-    <!-- **** Certifications Section **** -->
-    <section id="certifications">
-      <div class="container">
-        <h2 class="section-title dark-blue-text load-hidden">Certifications</h2>
-        <div class="row cert-grid">
-          <div class="col-lg-6 col-md-6 col-sm-12">
-            <div class="cert-card-wrap load-hidden">
-              <article class="cert-card">
-                <span class="cert-card__icon">
-                  <i class="fa fa-balance-scale" aria-hidden="true"></i>
-                </span>
-                <h3 class="cert-card__name">Introduction to Responsible AI</h3>
-                <p class="cert-card__meta">
-                  Google &middot;
-                  <time datetime="2025-07-14">July 2025</time>
-                </p>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cert-card__link"
-                  href="https://www.skills.google/public_profiles/9505f683-0cdd-471d-9c0e-5bb6fc4b2a18/badges/16948902"
-                >
-                  Verify credential
-                </a>
-              </article>
-            </div>
-          </div>
-          <!-- /END Certification -->
-
-          <div class="col-lg-6 col-md-6 col-sm-12">
-            <div class="cert-card-wrap load-hidden">
-              <article class="cert-card">
-                <span class="cert-card__icon">
-                  <i class="fa fa-language" aria-hidden="true"></i>
-                </span>
-                <h3 class="cert-card__name">Introduction to Large Language Models</h3>
-                <p class="cert-card__meta">
-                  Google &middot;
-                  <time datetime="2025-07-14">July 2025</time>
-                </p>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cert-card__link"
-                  href="https://www.skills.google/public_profiles/9505f683-0cdd-471d-9c0e-5bb6fc4b2a18/badges/16948872"
-                >
-                  Verify credential
-                </a>
-              </article>
-            </div>
-          </div>
-          <!-- /END Certification -->
-
-          <div class="col-lg-6 col-md-6 col-sm-12">
-            <div class="cert-card-wrap load-hidden">
-              <article class="cert-card">
-                <span class="cert-card__icon">
-                  <i class="fa fa-magic" aria-hidden="true"></i>
-                </span>
-                <h3 class="cert-card__name">Introduction to Generative AI</h3>
-                <p class="cert-card__meta">
-                  Google &middot;
-                  <time datetime="2025-07-14">July 2025</time>
-                </p>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cert-card__link"
-                  href="https://www.skills.google/public_profiles/9505f683-0cdd-471d-9c0e-5bb6fc4b2a18/badges/16948726"
-                >
-                  Verify credential
-                </a>
-              </article>
-            </div>
-          </div>
-          <!-- /END Certification -->
-
-          <div class="col-lg-6 col-md-6 col-sm-12">
-            <div class="cert-card-wrap load-hidden">
-              <article class="cert-card">
-                <span class="cert-card__icon">
-                  <i class="fa fa-code" aria-hidden="true"></i>
-                </span>
-                <h3 class="cert-card__name">An introduction to software development: M813_1</h3>
-                <p class="cert-card__meta">
-                  The Open University &middot;
-                  <time datetime="2026-07-15">July 2026</time>
-                </p>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cert-card__link"
-                  href="https://www.open.edu/openlearn/science-maths-technology/an-introduction-software-development/content-section-0?active-tab=description-tab"
-                >
-                  View course
-                </a>
-              </article>
-            </div>
-          </div>
-          <!-- /END Certification -->
-        </div>
-      </div>
-    </section>
-    <!-- /END Certifications Section -->
-
-    <!-- **** Endorsements Section **** -->
-    <section id="endorsements">
-      <div class="container">
-        <h2 class="section-title dark-blue-text load-hidden">Endorsements</h2>
-        <div class="row">
-          <div class="col-lg-8 col-md-12 offset-lg-2">
-            <figure class="endorsement-card load-hidden">
-              <span class="endorsement-card__mark" aria-hidden="true">
-                <i class="fa fa-quote-left"></i>
-              </span>
-              <blockquote class="endorsement-card__quote">
-                <p>
-                  &ldquo;Muhammad has demonstrated extensive involvement in
-                  extracurricular leadership, strong ethical standards,
-                  cross-cultural communication skills, and the ability to manage
-                  complex initiatives &mdash; qualities highly valued by U.S.
-                  academic institutions and scholarship committees. His profile
-                  reflects intellectual maturity, initiative, and a commitment
-                  to innovation and community impact.&rdquo;
-                </p>
-              </blockquote>
-              <figcaption class="endorsement-card__author">
-                <span class="endorsement-card__monogram" aria-hidden="true"
-                  >MC</span
-                >
-                <span class="endorsement-card__identity">
-                  <span class="endorsement-card__name">
-                    Mahendran Chinnaiah
-                  </span>
-                  <span class="endorsement-card__role">
-                    Healthcare Technology Leader @ CVS &mdash; IEEE Senior
-                    Member &mdash; Judge @
-                    <span class="text-nowrap">Build-a-thon</span> 2026
-                  </span>
-                </span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- /END Endorsements Section -->
-
-    <!-- **** Contact Section **** -->
-    <section id="contact">
-      <div class="container">
-        <h2 class="section-title load-hidden">Contact</h2>
-        <div class="contact-wrapper load-hidden">
-          <p class="contact-wrapper__text">Have an interesting project, a hackathon opportunity, or an idea involving AI and software? I'd love to connect, collaborate, and build something meaningful.
-
-</p>
-          <a
-            rel="noreferrer"
-            target="_blank"
-            class="cta-btn cta-btn--resume"
-            href="mailto:hi@fowad.lol"
-            >Email</a
-          >
-        </div>
-      </div>
-    </section>
-    <!-- /END Contact Section -->
-
-    <!-- **** Footer Section **** -->
-    <footer class="footer navbar-static-bottom">
-      <div class="container">
-        <a rel="noreferrer" href="#top" class="back-to-top" aria-label="Back to top">
-          <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
+    <header class="site-header">
+      <div class="shell site-header__inner">
+        <a class="wordmark" href="#top" aria-label="Muhammad Fowad, back to top">
+          <span class="wordmark__mark" aria-hidden="true"></span>
+          Muhammad Fowad
         </a>
-        <div class="social-links">
-          <a
-            rel="noreferrer"
-            href="https://github.com/cubecodefowad"
-            target="_blank"
-            aria-label="Muhammad Fowad on GitHub"
-          >
-            <i class="fa fa-github fa-inverse" aria-hidden="true"></i>
-          </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a class="site-nav__link" href="#work">Work</a>
+          <a class="site-nav__link" href="#about">About</a>
+          <a class="site-nav__link" href="#experience">Experience</a>
+          <a class="site-nav__link" href="#credentials">Credentials</a>
+          <a class="site-nav__cta" href="mailto:hi@fowad.lol">Email</a>
+        </nav>
+
+        <details class="mobile-nav">
+          <summary class="mobile-nav__toggle">
+            <span class="mobile-nav__bars" aria-hidden="true"
+              ><span></span><span></span
+            ></span>
+            <span class="u-sr-only">Menu</span>
+          </summary>
+          <div class="mobile-nav__panel">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#credentials">Credentials</a>
+            <a href="mailto:hi@fowad.lol">hi@fowad.lol</a>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- **** Hero **** -->
+      <section class="hero" id="top">
+        <div class="shell hero__grid">
+          <div class="hero__intro">
+            <h1 class="hero__name">
+              <span class="hero__name-line">Muhammad</span>
+              <span class="hero__name-line"
+                >Fowad<span class="hero__dot" aria-hidden="true">.</span></span
+              >
+            </h1>
+            <p class="hero__lede">
+              Aspiring AI and software developer in Al Khobar, Saudi Arabia. I
+              build things at the intersection of AI, software, and community.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#work">
+                See selected work
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M8 3v10M3.5 8.5 8 13l4.5-4.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+              <a class="link-arrow" href="mailto:hi@fowad.lol">
+                hi@fowad.lol
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M4 12 12 4M5.5 4H12v6.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero__portrait" data-reveal>
+            <div class="portrait">
+              <picture>
+                <source type="image/webp" srcset="assets/profile.webp" />
+                <img
+                  src="assets/profile.png"
+                  alt="Portrait of Muhammad Fowad"
+                  width="1103"
+                  height="1426"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <figcaption class="portrait__caption">
+              Al Khobar, Saudi Arabia
+            </figcaption>
+          </figure>
         </div>
 
-        <hr />
+      </section>
+      <!-- /END Hero -->
 
-        <p class="footer__text">© 2026 Muhammad Fowad</p>
+      <!-- **** Work **** -->
+      <section class="section" id="work">
+        <div class="shell">
+          <header class="section__head">
+            <h2 class="section__title">Selected work</h2>
+          </header>
 
+          <div class="work-list">
+            <article class="work" data-reveal>
+              <div class="work__body">
+                <p class="work__meta">Quran reader &middot; 114 surahs</p>
+                <h3 class="work__title">Mushafly</h3>
+                <p class="work__text">
+                  Built a Quran reader for all 114 surahs and 6,236 verses,
+                  pairing Arabic text with English and Indonesian translations,
+                  an Arabic commentary, source-derived Tajweed highlighting, and
+                  verse-by-verse recitation. Bookmarks and reading position stay
+                  privately on the device, with no account required.
+                </p>
+                <ul class="work__links">
+                  <li>
+                    <a
+                      class="link-arrow"
+                      rel="noreferrer"
+                      target="_blank"
+                      href="https://mushafly.com"
+                    >
+                      mushafly.com
+                      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path
+                          d="M4 12 12 4M5.5 4H12v6.5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.4"
+                          stroke-linecap="square"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <a
+                class="work__shot plate"
+                rel="noreferrer"
+                href="https://mushafly.com"
+                target="_blank"
+                aria-label="Open the Mushafly live site"
+              >
+                <picture>
+                  <source type="image/webp" srcset="assets/mushafly.webp" />
+                  <img
+                    class="plate__img"
+                    src="assets/mushafly.png"
+                    alt="Mushafly Quran reader home page with the surah directory"
+                    width="1886"
+                    height="861"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </a>
+            </article>
 
+            <article class="work" data-reveal>
+              <div class="work__body">
+                <p class="work__meta">AI web app &middot; internet history</p>
+                <h3 class="work__title">Internet Archaeologist</h3>
+                <p class="work__text">
+                  Built an AI-powered web app that estimates the age of internet
+                  sites and ranks them based on their historical significance.
+                  Combined interactive visualizations with automated analysis to
+                  make exploring internet history more engaging.
+                </p>
+                <ul class="work__links">
+                  <li>
+                    <a
+                      class="link-arrow"
+                      rel="noreferrer"
+                      target="_blank"
+                      href="https://Archaeologist.fowad.lol/"
+                    >
+                      Visit the app
+                      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path
+                          d="M4 12 12 4M5.5 4H12v6.5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.4"
+                          stroke-linecap="square"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="link-arrow"
+                      rel="noreferrer"
+                      target="_blank"
+                      href="https://github.com/cubecodefowad/internet-archaeologist"
+                    >
+                      Source
+                      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path
+                          d="M4 12 12 4M5.5 4H12v6.5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.4"
+                          stroke-linecap="square"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <a
+                class="work__shot plate"
+                rel="noreferrer"
+                href="https://Archaeologist.fowad.lol/"
+                target="_blank"
+                aria-label="Open the Internet Archaeologist live site"
+              >
+                <picture>
+                  <source type="image/webp" srcset="assets/archaeologist.webp" />
+                  <img
+                    class="plate__img"
+                    src="assets/archaeologist.png"
+                    alt="Internet Archaeologist project interface"
+                    width="1867"
+                    height="862"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </a>
+            </article>
+
+            <article class="work" data-reveal>
+              <div class="work__body">
+                <p class="work__meta">Flask game &middot; riddles</p>
+                <h3 class="work__title">MindMaze</h3>
+                <p class="work__text">
+                  Built a Flask-based riddle game where players solve
+                  brain-teasing questions to progress through levels. Combined
+                  Python and web development to create an interactive experience
+                  that makes learning and problem-solving fun.
+                </p>
+                <ul class="work__links">
+                  <li>
+                    <a
+                      class="link-arrow"
+                      rel="noreferrer"
+                      target="_blank"
+                      href="https://mindmaze.fowad.lol"
+                    >
+                      Play MindMaze
+                      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path
+                          d="M4 12 12 4M5.5 4H12v6.5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.4"
+                          stroke-linecap="square"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="link-arrow"
+                      rel="noreferrer"
+                      target="_blank"
+                      href="https://github.com/cubecodefowad/MindMaze"
+                    >
+                      Source
+                      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path
+                          d="M4 12 12 4M5.5 4H12v6.5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.4"
+                          stroke-linecap="square"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <a
+                class="work__shot plate"
+                rel="noreferrer"
+                href="https://mindmaze.fowad.lol"
+                target="_blank"
+                aria-label="Open the MindMaze live site"
+              >
+                <picture>
+                  <source type="image/webp" srcset="assets/mindmaze.webp" />
+                  <img
+                    class="plate__img"
+                    src="assets/mindmaze.png"
+                    alt="MindMaze riddle game interface"
+                    width="1885"
+                    height="855"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </a>
+            </article>
+          </div>
+
+          <p class="work__more">
+            <a
+              class="link-arrow"
+              rel="noreferrer"
+              target="_blank"
+              href="https://github.com/cubecodefowad"
+            >
+              More on GitHub
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path
+                  d="M4 12 12 4M5.5 4H12v6.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="square"
+                />
+              </svg>
+            </a>
+          </p>
+        </div>
+      </section>
+      <!-- /END Work -->
+
+      <!-- **** About **** -->
+      <section class="section" id="about">
+        <div class="shell about">
+          <h2 class="section__title about__title">About</h2>
+
+          <div class="about__body">
+            <p class="about__lede">
+              I'm an aspiring AI developer from Saudi Arabia, passionate about
+              AI, software development, and cybersecurity. I build web
+              applications, experiment with AI, and turn ideas into real
+              projects using Python, Flask, React, and TypeScript.
+            </p>
+            <p class="about__text">
+              Outside coding, I'm the founder of Build-a-thon, an online
+              hackathon with 245 participants and over $19,500 in prizes and
+              sponsorships. I'm also President of my school's Computer Science
+              Club, where I lead a community of 40 members. My goal is to study
+              AI and build technology that makes a difference.
+            </p>
+          </div>
+
+          <aside class="about__aside">
+            <dl class="meta-list">
+              <div class="meta-list__item">
+                <dt>Based in</dt>
+                <dd>Al Khobar, Saudi Arabia</dd>
+              </div>
+              <div class="meta-list__item">
+                <dt>Focus</dt>
+                <dd>AI, software, cybersecurity</dd>
+              </div>
+              <div class="meta-list__item">
+                <dt>Working in</dt>
+                <dd>Python, Flask, React, TypeScript</dd>
+              </div>
+            </dl>
+            <a
+              class="btn btn--ghost about__resume js-resume-trigger"
+              href="mailto:hi@fowad.lol"
+              aria-haspopup="dialog"
+            >
+              Request resume
+            </a>
+          </aside>
+        </div>
+      </section>
+      <!-- /END About -->
+
+      <!-- **** Experience **** -->
+      <section class="section" id="experience">
+        <div class="shell">
+          <header class="section__head">
+            <h2 class="section__title">Experience</h2>
+          </header>
+
+          <ol class="roles">
+            <li class="role" data-reveal>
+              <div class="role__head">
+                <h3 class="role__org">Bramwell</h3>
+                <p class="role__title">Founder</p>
+              </div>
+              <p class="role__text">
+                Founded Bramwell, a digital services and automation studio that
+                helps small businesses work smarter. Built the practice around AI
+                receptionists, responsive websites, business automation
+                workflows, and custom AI integrations — taking each engagement
+                from discovery and design through build and ongoing improvement.
+              </p>
+              <a
+                class="link-arrow role__link"
+                rel="noreferrer"
+                target="_blank"
+                href="https://bramwell.top"
+              >
+                bramwell.top
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M4 12 12 4M5.5 4H12v6.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+            </li>
+
+            <li class="role" data-reveal>
+              <div class="role__head">
+                <h3 class="role__org">Build-a-thon</h3>
+                <p class="role__title">Founder &amp; Organizer</p>
+              </div>
+              <p class="role__text">
+                Founded and organized an online hackathon for developers aged
+                13–22, bringing together 245 participants and securing $19,500+
+                in prizes and sponsorships. Led event planning, sponsor
+                coordination, and community building.
+              </p>
+              <a
+                class="link-arrow role__link"
+                rel="noreferrer"
+                target="_blank"
+                href="https://www.buildathon.dev"
+              >
+                buildathon.dev
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M4 12 12 4M5.5 4H12v6.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <!-- /END Experience -->
+
+      <!-- **** Endorsement **** -->
+      <section class="section section--endorsement" id="endorsement">
+        <div class="shell endorsement">
+          <h2 class="endorsement__title">Endorsement</h2>
+          <figure class="endorsement__figure">
+            <blockquote class="endorsement__quote">
+              <p>
+                “Muhammad has demonstrated extensive involvement in
+                extracurricular leadership, strong ethical standards,
+                cross-cultural communication skills, and the ability to manage
+                complex initiatives — qualities highly valued by U.S. academic
+                institutions and scholarship committees. His profile reflects
+                intellectual maturity, initiative, and a commitment to
+                innovation and community impact.”
+              </p>
+            </blockquote>
+            <figcaption class="endorsement__by">
+              <span class="endorsement__name">Mahendran Chinnaiah</span>
+              <span class="endorsement__role">
+                Healthcare Technology Leader @ CVS — IEEE Senior Member — Judge
+                @ Build-a-thon 2026
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <!-- /END Endorsement -->
+
+      <!-- **** Credentials **** -->
+      <section class="section" id="credentials">
+        <div class="shell">
+          <header class="section__head">
+            <h2 class="section__title">Credentials</h2>
+          </header>
+
+          <ul class="creds">
+            <li class="cred" data-reveal>
+              <div class="cred__main">
+                <h3 class="cred__name">Introduction to Responsible AI</h3>
+                <p class="cred__issuer">Google</p>
+              </div>
+              <time class="cred__date" datetime="2025-07-14">July 2025</time>
+              <a
+                class="cred__link"
+                rel="noreferrer"
+                target="_blank"
+                href="https://www.skills.google/public_profiles/9505f683-0cdd-471d-9c0e-5bb6fc4b2a18/badges/16948902"
+              >
+                Verify
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M4 12 12 4M5.5 4H12v6.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+            </li>
+
+            <li class="cred" data-reveal>
+              <div class="cred__main">
+                <h3 class="cred__name">Introduction to Large Language Models</h3>
+                <p class="cred__issuer">Google</p>
+              </div>
+              <time class="cred__date" datetime="2025-07-14">July 2025</time>
+              <a
+                class="cred__link"
+                rel="noreferrer"
+                target="_blank"
+                href="https://www.skills.google/public_profiles/9505f683-0cdd-471d-9c0e-5bb6fc4b2a18/badges/16948872"
+              >
+                Verify
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M4 12 12 4M5.5 4H12v6.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+            </li>
+
+            <li class="cred" data-reveal>
+              <div class="cred__main">
+                <h3 class="cred__name">Introduction to Generative AI</h3>
+                <p class="cred__issuer">Google</p>
+              </div>
+              <time class="cred__date" datetime="2025-07-14">July 2025</time>
+              <a
+                class="cred__link"
+                rel="noreferrer"
+                target="_blank"
+                href="https://www.skills.google/public_profiles/9505f683-0cdd-471d-9c0e-5bb6fc4b2a18/badges/16948726"
+              >
+                Verify
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M4 12 12 4M5.5 4H12v6.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+            </li>
+
+            <li class="cred" data-reveal>
+              <div class="cred__main">
+                <h3 class="cred__name">
+                  An introduction to software development: M813_1
+                </h3>
+                <p class="cred__issuer">The Open University</p>
+              </div>
+              <time class="cred__date" datetime="2026-07-15">July 2026</time>
+              <a
+                class="cred__link"
+                rel="noreferrer"
+                target="_blank"
+                href="https://www.open.edu/openlearn/science-maths-technology/an-introduction-software-development/content-section-0?active-tab=description-tab"
+              >
+                View course
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M4 12 12 4M5.5 4H12v6.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- /END Credentials -->
+
+      <!-- **** Contact **** -->
+      <section class="section section--contact" id="contact">
+        <div class="shell contact">
+          <h2 class="contact__title">Let's build something.</h2>
+          <p class="contact__text">
+            Have an interesting project, a hackathon opportunity, or an idea
+            involving AI and software? I'd love to connect, collaborate, and
+            build something meaningful.
+          </p>
+          <a class="contact__email" href="mailto:hi@fowad.lol">
+            hi@fowad.lol
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path
+                d="M4 12 12 4M5.5 4H12v6.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+                stroke-linecap="square"
+              />
+            </svg>
+          </a>
+          <p class="contact__links">
+            <a
+              class="link-arrow"
+              rel="noreferrer"
+              target="_blank"
+              href="https://github.com/cubecodefowad"
+            >
+              GitHub
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path
+                  d="M4 12 12 4M5.5 4H12v6.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="square"
+                />
+              </svg>
+            </a>
+          </p>
+        </div>
+      </section>
+      <!-- /END Contact -->
+    </main>
+
+    <!-- **** Footer **** -->
+    <footer class="footer">
+      <div class="shell footer__inner">
+        <p class="footer__copy">© 2026 Muhammad Fowad</p>
+        <p class="footer__place">Al Khobar, Saudi Arabia</p>
+        <a class="footer__top" href="#top">
+          Back to top
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            <path
+              d="M8 13V3M3.5 7.5 8 3l4.5 4.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="square"
+            />
+          </svg>
+        </a>
       </div>
     </footer>
-    <!-- /END Footer Section -->
+    <!-- /END Footer -->
 
     <!-- **** Resume dialog **** -->
     <dialog
@@ -623,7 +715,7 @@ Built a Flask-based riddle game where players solve brain-teasing questions to p
         I'd be glad to share it &mdash; email me and I'll send my resume over.
       </p>
       <form method="dialog" class="resume-modal__actions">
-        <a class="cta-btn cta-btn--hero" href="mailto:hi@fowad.lol">
+        <a class="btn btn--primary" href="mailto:hi@fowad.lol">
           Email hi@fowad.lol
         </a>
         <button type="submit" class="resume-modal__close">Close</button>

@@ -1,0 +1,91 @@
+.work-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.work {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(1.5rem, 3.5vw, 3.5rem);
+  padding-block: clamp(1.75rem, 4vw, 3rem);
+  border-top: 1px solid var(--line);
+
+  &:last-of-type {
+    border-bottom: 1px solid var(--line);
+  }
+
+  &:hover .work__shot {
+    border-color: var(--line-strong);
+  }
+
+  &:hover .work__shot .plate__img {
+    transform: scale(1.012);
+  }
+
+  &__body {
+    min-width: 0;
+  }
+
+  &__meta {
+    color: $accent;
+    font-size: var(--fs-sm);
+    line-height: 1.4;
+    letter-spacing: 0.005em;
+  }
+
+  &__title {
+    margin: 0.45rem 0 0.85rem;
+    font-size: var(--fs-h3);
+    font-weight: 600;
+  }
+
+  &__text {
+    max-width: 46ch;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.75rem;
+    margin-top: 1.5rem;
+  }
+
+  // Matches the 1886×861 captures exactly, so the whole screenshot is shown
+  // and nothing is cropped off either side.
+  &__shot {
+    aspect-ratio: 2.19 / 1;
+  }
+
+  // A barely-there grade knits three differently coloured products into the
+  // palette; pointing at the plate restores the screenshot's own colour.
+  &__shot .plate__img {
+    filter: saturate(0.94) contrast(1.02);
+  }
+
+  &:hover .work__shot .plate__img {
+    filter: none;
+  }
+
+  &__more {
+    padding-top: 1.75rem;
+  }
+}
+
+@include respond(tab-port) {
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding-block: clamp(1.75rem, 5vw, 2.5rem);
+
+    &__text {
+      max-width: 60ch;
+    }
+
+    &__shot {
+      aspect-ratio: 2.19 / 1;
+    }
+  }
+}
+
+

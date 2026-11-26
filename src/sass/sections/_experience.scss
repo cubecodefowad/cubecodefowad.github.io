@@ -1,0 +1,16 @@
+// The experience section reuses the project row layout from _projects.scss, so
+// it only owns its surface and the rhythm around it.
+#experience {
+  // Continues the white projects surface, so the two sections read as one
+  // continuous list of work.
+  background-color: $white-color;
+  color: $dark-blue-text;
+  // The projects wrapper already runs out 12rem above this section, so the
+  // heading needs no extra top padding. The certifications gradient that
+  // follows owns the space it needs, so the bottom padding stays small.
+  padding: 0 0 2rem;
+
+  @include respond(phone) {
+    padding: 4rem 0 2rem;
+  }
+}

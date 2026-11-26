@@ -8,7 +8,12 @@
     margin-top: 0;
     padding-top: 5rem;
   }
+}
 
+// The project rows are shared by the projects and experience sections, so the
+// layout lives on one selector instead of being duplicated.
+#projects,
+#experience {
   .project-wrapper {
     margin-bottom: 12rem;
 

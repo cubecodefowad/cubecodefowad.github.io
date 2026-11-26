@@ -8,7 +8,7 @@ work itself lead.
 
 “Deep survey”: a white field, black type, one full-bleed black band, hairline
 rules instead of cards, and a display grotesque with optical sizing. The page
-carries no hue at all; the only colour on it is the photograph of Muhammad.
+carries no hue at all — white, black and the neutral greys between them.
 Evidence (screenshots, credentials, the endorsement) is framed, never decorated.
 
 ## Palette
@@ -18,7 +18,7 @@ Monochrome only — white, black, and the greys between them.
 | Token           | Value     | Role                                        |
 | --------------- | --------- | ------------------------------------------- |
 | `--ink`         | `#FFFFFF` | Page ground, fixed header, footer           |
-| `--ink-raised`  | `#F4F4F4` | Screenshot plates, portrait ground, dialog  |
+| `--ink-raised`  | `#F4F4F4` | Screenshot plates, dialog ground            |
 | `--accent`      | `#0A0A0A` | Primary action, endorsement band, email     |
 | `--accent-dim`  | `#333333` | Primary action hover                        |
 | `--paper`       | `#0A0A0A` | Headings and primary copy                   |
@@ -55,7 +55,6 @@ after its copy and credential links held to the right.
 - `.plate` — one 1px border, 14px radius, no shadow. Screenshots keep their
   native 2.19:1 capture ratio so none of the UI is cropped, held at
   `saturate(.94)` and restored to full colour on hover.
-- `.portrait` — 4:5 plate at natural colour. No grade, tint or overlay.
 - `.btn--primary` — black fill, white label; `.btn--ghost` — hairline border,
   fills black on hover.
 - `.link-arrow` — 1px underline at 32% black, arrow nudges on hover.
@@ -67,7 +66,7 @@ after its copy and credential links held to the right.
 ## Motion
 
 One authored entrance: a 0.7s ease-out reveal from 1.35rem (IntersectionObserver,
-one-shot) plus a 1.1s clip wipe on the portrait. Hover transitions run 0.45s on
+one-shot). Hover transitions run 0.45s on
 `cubic-bezier(.22,1,.36,1)`. `prefers-reduced-motion` disables all of it and
 content ships visible without JS.
 
@@ -82,5 +81,4 @@ original PNG fallback via `<picture>`; project screenshots are generated at
 - White, black and neutral greys only. No hue in chrome, states or decoration.
 - One inverted band per page. Do not add a second.
 - One border **or** one shadow per surface, never both.
-- The portrait ships untouched; never tint, grade or duotone it.
 - Hairlines carry structure; cards are the fallback, not the default.
